@@ -1,4 +1,6 @@
-<!-- GER1E-DOC-SCHEMA: v1 -->
+<!-- GER1E-DOC-SCHEMA: v2 -->
+# User Scanner
+
 <a id="user-scanner"></a>
 <div align="center">
 
@@ -44,7 +46,7 @@ The upstream-derived module set exposes **455+ scan vectors** across email-integ
 ---
 
 <a id="sponsored-by"></a>
-<sub><strong>01 // 💖 Sponsored by</strong></sub>
+## 💖 Sponsored by
 
 <p align="center">
   <a href="https://webvetted.com/user-scanner?ref=github&utm_source=github" target="_blank">
@@ -71,7 +73,7 @@ The upstream-derived module set exposes **455+ scan vectors** across email-integ
 ---
 
 <a id="key-features"></a>
-<sub><strong>02 // ✨ Key Features</strong></sub>
+## ✨ Key Features
 
 - 🔎 **Scoped Email & Username OSINT:** Query supported public-facing signals across 455+ platform modules for authorized investigations.
 - 👤 **Public Metadata Collection:** Collects exposed profile metadata such as avatars, bios, follower counts, public identifiers, and account attributes where modules support them.
@@ -87,10 +89,10 @@ The upstream-derived module set exposes **455+ scan vectors** across email-integ
 ---
 
 <a id="installation"></a>
-<sub><strong>03 // 🚀 Installation</strong></sub>
+## 🚀 Installation
 
 <a id="via-pypi-recommended"></a>
-<sub><strong>04 // 🐍 Via PyPI (Recommended)</strong></sub>
+## 🐍 Via PyPI (Recommended)
 
 ```bash
 # Upgrade pip and install user-scanner
@@ -102,7 +104,7 @@ pip install "user-scanner[mcp]"
 ```
 
 <a id="virtual-environment-setup"></a>
-<sub><strong>05 // 📦 Virtual Environment Setup</strong></sub>
+## 📦 Virtual Environment Setup
 
 ```bash
 # Create and activate virtual environment
@@ -114,7 +116,7 @@ pip install user-scanner
 ```
 
 <a id="via-nix-linux-macos"></a>
-<sub><strong>06 // ❄️ Via Nix (Linux & macOS)</strong></sub>
+## ❄️ Via Nix (Linux & macOS)
 
 ```bash
 # Run instantly without installing permanently
@@ -127,13 +129,13 @@ nix shell github:kaifcodec/user-scanner/main
 ---
 
 <a id="usage-guide"></a>
-<sub><strong>07 // 💻 Usage Guide</strong></sub>
+## 💻 Usage Guide
 
 > [!CAUTION]
 > The examples below use synthetic identifiers. Substitute a real identifier only when it is in your authorized scope. Respect platform terms, legal restrictions, data-minimization requirements, and rate limits.
 
 <a id="1-basic-username-email-scanning"></a>
-<sub><strong>08 // 1. Basic Username and Email Scanning</strong></sub>
+## 1. Basic Username and Email Scanning
 
 Run a bounded scan for a single authorized username or email identifier:
 
@@ -143,7 +145,7 @@ user-scanner -e johndoe@gmail.com   # Single email scan
 ```
 
 <a id="2-cross-scan-pivot-intelligence"></a>
-<sub><strong>09 // 2. Cross-Scan & Pivot Intelligence</strong></sub>
+## 2. Cross-Scan & Pivot Intelligence
 
 An email or username scan can return a **registration or profile indicator**; it does not prove account ownership or activity. `--cross-scan` can collect exposed handles, public profile links, and secondary public identifiers from in-scope results and use them as additional investigative leads. Review pivots before drawing identity conclusions.
 
@@ -164,7 +166,7 @@ user-scanner -u johndoe --cross-scan --cross-depth 2                  # Follow a
 > 💡 *For confidence scoring, link classification rules, and cost models, see **[docs/CROSS_SCAN.md](docs/CROSS_SCAN.md)**.*
 
 <a id="3-hudson-rock-malware-breach-intelligence"></a>
-<sub><strong>10 // 3. Hudson Rock Malware Breach Intelligence</strong></sub>
+## 3. Hudson Rock Malware Breach Intelligence
 
 Where authorized and lawful, add infostealer exposure context for an in-scope username or email identifier:
 
@@ -178,7 +180,7 @@ Treat any returned material as sensitive investigative context. Do not republish
 > 🖼️ *To view output terminal screenshots and visual previews, see **[docs/EXAMPLES.md](docs/EXAMPLES.md)**.*
 
 <a id="4-targeted-category-module-scanning"></a>
-<sub><strong>11 // 4. Targeted Category & Module Scanning</strong></sub>
+## 4. Targeted Category & Module Scanning
 
 Prefer the smallest module/category set that answers the authorized investigative question:
 
@@ -192,7 +194,7 @@ user-scanner -le                              # List email categories/modules
 ```
 
 <a id="5-bulk-file-scanning"></a>
-<sub><strong>12 // 5. Bulk File Scanning</strong></sub>
+## 5. Bulk File Scanning
 
 Bulk inputs increase privacy and rate-limit impact. Use them only when every identifier is covered by the same authorization and evidence-handling policy:
 
@@ -202,7 +204,7 @@ user-scanner -ef emails.txt
 ```
 
 <a id="6-report-exports-options-proxies"></a>
-<sub><strong>13 // 6. Reports, Output and Approved Network Configuration</strong></sub>
+## 6. Reports, Output and Approved Network Configuration
 
 ```bash
 # Export results to PDF, JSON, or CSV
@@ -217,12 +219,12 @@ user-scanner -u johndoe -P proxies.txt --validate-proxies
 ```
 
 <a id="7-ai-llm-agent-integration-mcp-server"></a>
-<sub><strong>14 // 7. AI & LLM Agent Integration (MCP Server)</strong></sub>
+## 7. AI & LLM Agent Integration (MCP Server)
 
 Connect `user-scanner` to compatible AI clients through the **Model Context Protocol (MCP)**. Agent access does not expand authorization: every identifier, module set, pivot, proxy and output remains subject to the same defensive scope and evidence rules as direct CLI use.
 
 <a id="starting-the-server"></a>
-<sub><strong>15 // Starting the Server</strong></sub>
+## Starting the Server
 
 ```bash
 # Start the MCP server over standard I/O (stdio)
@@ -233,7 +235,7 @@ user-scanner-mcp -v
 ```
 
 <a id="mcp-client-configuration"></a>
-<sub><strong>16 // MCP Client Configuration</strong></sub>
+## MCP Client Configuration
 
 Add `user-scanner` to your client configuration (e.g. `claude_desktop_config.json` or `mcp_config.json`):
 
@@ -248,7 +250,7 @@ Add `user-scanner` to your client configuration (e.g. `claude_desktop_config.jso
 ```
 
 <a id="exposed-ai-tools"></a>
-<sub><strong>17 // Exposed AI Tools</strong></sub>
+## Exposed AI Tools
 
 | Tool | Description | Scope rule |
 | :--- | :--- | :--- |
@@ -259,7 +261,7 @@ Add `user-scanner` to your client configuration (e.g. `claude_desktop_config.jso
 ---
 
 <a id="documentation-hub"></a>
-<sub><strong>18 // 📚 Documentation Hub</strong></sub>
+## 📚 Documentation Hub
 
 Explore detailed documentation guides in the [`docs/`](docs/) directory:
 
@@ -273,7 +275,7 @@ Explore detailed documentation guides in the [`docs/`](docs/) directory:
 ---
 
 <a id="python-library-mode"></a>
-<sub><strong>19 // 🐍 Python Library Mode</strong></sub>
+## 🐍 Python Library Mode
 
 Integrate the User Scanner engine into an authorized application workflow:
 
@@ -295,7 +297,7 @@ asyncio.run(main())
 ---
 
 <a id="support-the-project"></a>
-<sub><strong>20 // 💖 Support the Project</strong></sub>
+## 💖 Support the Project
 
 Web platforms constantly update their public interfaces. Maintaining a large module set requires ongoing work to keep results useful and defensible for the cybersecurity community.
 
@@ -304,7 +306,7 @@ If `user-scanner` has saved time in an authorized investigation or defensive rev
 👉 **[Sponsor on GitHub](https://github.com/sponsors/kaifcodec)**
 
 <a id="project-sponsors"></a>
-<sub><strong>21 // Project Sponsors</strong></sub>
+## Project Sponsors
 
 Huge thanks to contributors and sponsors supporting the upstream project.
 
@@ -337,15 +339,17 @@ Huge thanks to contributors and sponsors supporting the upstream project.
 ---
 
 <a id="contributing"></a>
-<sub><strong>22 // 📜 Contributing</strong></sub>
+## 📜 Contributing
 
 We welcome community contributions. Please read the **[Contributing Guidelines](CONTRIBUTING.md)** and **[Security Policy](SECURITY.md)** before opening a PR or submitting a new module.
 
 ---
 
 <a id="disclaimer"></a>
-<sub><strong>23 // ⚠️ Disclaimer</strong></sub>
+## ⚠️ Disclaimer
 
 This fork is provided for **educational use**, **authorized security research**, and **defensive OSINT investigations**. Authorization, lawful basis, scope, platform terms, rate limits, data minimization, retention, and disclosure obligations remain the operator's responsibility. Scanner output is an investigative indicator and must not be presented as proof that two identities belong to the same person or that a person performed any activity.
 
-<p align="center"><sub>GER1E // USER SCANNER // MOBILE-SAFE DOCUMENTATION</sub></p>
+---
+
+[GER1E profile](https://github.com/ger1e) · [Project index](https://github.com/ger1e?tab=repositories)
